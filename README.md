@@ -43,6 +43,8 @@ Key variables include:
 - Device Protection
 - Churn
 
+- Data Source: https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+
 ---
 
 ## Tools Used
@@ -71,18 +73,6 @@ Key variables include:
 - Churn Rate
 - Revenue Lost from Churn
 - Average Monthly Charge
-
----
-
-## Dashboard Preview
-
-> *(Insert your dashboard screenshot here.)*
-
-Example:
-
-```
-![Dashboard](06_Images/Dashboard.png)
-```
 
 ---
 
@@ -143,6 +133,4 @@ Telecom-Customer-Churn/
 
 Data Analytics Intern | Pharmacist | Aspiring Data Analyst
 
-LinkedIn: *(Add your LinkedIn profile here)*
-
-GitHub: *(Add your GitHub profile here)*
+LinkedIn: *https://www.linkedin.com/in/ebube-okafor -318275233*
